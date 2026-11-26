@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laptop Camera Capture</title>
+</head>
+<body>
+    <h1>Laptop Camera Capture</h1>
+
+    <video id="preview" width="480" autoplay playsinline muted
+           style="max-width: 100%; background: #222;"></video>
+
+    <p>
+        <button id="start">Start Camera</button>
+        <button id="capture" disabled>Capture and Save</button>
+    </p>
+
+    <p id="status" role="status"></p>
+    <canvas id="photo" hidden></canvas>
+
+    <script>
+        const preview = document.getElementById("preview");
+        const startButton = document.getElementById("start");
+        const captureButton = document.getElementById("capture");
+        const status = document.getElementById("status");
+        const canvas = document.getElementById("photo");
+
+        startButton.addEventListener("click", async () => {
+            if (!navigator.mediaDevices?.getUserMedia) {
+                status.textContent = "Open this page on localhost or HTTPS.";
+                return;
+            }
+
+            startButton.disabled = true;
+            let stream;
+
+            try {
+                stream = await navigator.mediaDevices.getUserMedia({
+                    video: true,
+                    audio: false
+                });
+
+                preview.srcObject = stream;
+                await preview.play();
+                captureButton.disabled = false;
+                status.textContent = "Camera ready.";
+            } catch (error) {
+                stream?.getTracks().forEach(track => track.stop());
+                preview.srcObject = null;
+                status.textContent = `Could not start the camera: ${error.message}`;
+                startButton.disabled = false;
+            }
+        });
+
+        captureButton.addEventListener("click", () => {
+            canvas.width = preview.videoWidth;
+            canvas.height = preview.videoHeight;
+            canvas.getContext("2d").drawImage(preview, 0, 0);
+
+            const link = document.createElement("a");
+            link.download = `photo-${Date.now()}.png`;
+            link.href = canvas.toDataURL("image/png");
+            link.click();
+        });
+    </script>
+</body>
+</html>

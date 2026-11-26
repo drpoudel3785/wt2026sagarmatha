@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Image Maps</title>
+</head>
+
+<body>
+    <a href="mailto:someone@://example.com...">
+  Email the Team
+</a>
+
+    
+    <a id="home"></a>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="https://www.facebook.com" target="_blank" title="Facebook">Facebook</a>
+    <a href="list.html">List</a>
+    <a href="mailto:info@scst.edu.np?subject=Message from url">Email Us</a>
+    <img src="images/himalaya.jpg"
+        alt="" width="500" 
+        class="aligncenter size-medium wp-image-910965" 
+        usemap="#shapemap" />
+
+    <map name="shapemap">
+        <!-- area tag contained image. -->
+        <area shape="poly" coords="59,31,28,83,91,83"
+            href="https://youtube.com" 
+            target="_blank"
+            alt="Youtube">
+
+        <area shape="circle" coords="155,56,26"
+            href="https://facebook.com" 
+            alt="Facebook"
+            target="_blank">
+
+        <area shape="rect" coords="224,30,276,82"
+            href="https://scst.edu.np/" 
+            target="_blank"
+            alt="Sagarmath College">
+    </map>
+    
+    <div style="width:960px; min-height: 800px;">
+          <a id="about"></a>
+        About
+    <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio quasi praesentium porro esse ipsam totam reprehenderit unde iure, rerum itaque nostrum corporis vitae veritatis repellendus expedita repudiandae. Et, corrupti fuga?
+    </p>
+    </div>
+
+     <div style="width:960px; min-height: 800px;">
+          <a id="contact"></a>
+        Contact
+    <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio quasi praesentium porro esse ipsam totam reprehenderit unde iure, rerum itaque nostrum corporis vitae veritatis repellendus expedita repudiandae. Et, corrupti fuga?
+    </p>
+    </div>
+    <a href="#top">^Top</a>
+    
+</body>
+
+</html>
