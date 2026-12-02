@@ -5,8 +5,12 @@ Task3: Basic site layout use of text formatting, images, list, etc
 Task4: Add different types of hyperlink on the task3.
 Task5: Table layout use of rowspan and colspan
 Task6: User Registration and Login Form
-Task7: Wrap UP with all newly added html5 structure tag with site layout + audio and video
+Task7: Wrap UP with all newly added html5 structure tag with site layout + audio and video, iframe, favicon, metatags
 
 
 Lab2
-Task1:
+Task1: Inline, Internal, External stylesheet
+Task2: Use of Different CSS Selectors Universal, ID, class, Type, Decedents, Child, Grouping, Attribute, Adjacent Sibling, General Sibling
+Task3: Complete Site layout design with different selectors with attributes
+Task4: Convert the Task 3 to Responsive Site Layout Design
+

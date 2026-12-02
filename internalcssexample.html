@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Shadow Effects</title>
+
+    <style>
+/*
+Property	Syntax
+box-shadow	box-shadow: offset-x offset-y [blur-radius] [spread-radius] [color] [inset];
+text-shadow	text-shadow: offset-x offset-y [blur-radius] [color];
+
+
+Square brackets indicate optional values. Omit the brackets when writing CSS.
+- offset-x moves the shadow horizontally. A positive value moves it right.
+- offset-y moves the shadow vertically. A positive value moves it down.
+- blur-radius controls how soft the shadow edges are. The default is 0.
+- spread-radius expands or shrinks a box shadow. The default is 0.
+- color sets the shadow color.
+- inset places the box shadow inside the element.
+        */
+        #div1 {
+            width: 200px;
+            padding: 20px;
+            background-color: #eeeeee;
+            font-size: 28px;
+
+            text-shadow: 3px 2px green;
+            box-shadow: 10px 10px blue;
+        }
+    </style>
+</head>
+<body>
+    <div id="div1">CSIT Exam</div>
+</body>
+</html>
