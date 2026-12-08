@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>CSS Shadow Effects</title>
+    <meta name="viewport"  content="width=device-width,"
 
     <style>
 /*
@@ -18,7 +19,12 @@ Square brackets indicate optional values. Omit the brackets when writing CSS.
 - spread-radius expands or shrinks a box shadow. The default is 0.
 - color sets the shadow color.
 - inset places the box shadow inside the element.
+
         */
+        *{
+    margin:0px;
+    padding:0px;
+}  
         #div1 {
             width: 200px;
             padding: 20px;
@@ -28,9 +34,28 @@ Square brackets indicate optional values. Omit the brackets when writing CSS.
             text-shadow: 3px 2px green;
             box-shadow: 10px 10px blue;
         }
+        #container{
+            width:1320px;
+            margin:auto auto;
+            min-height:2500px;
+            border-radius: 0px 25px 0px 50px;
+            background-color: blanchedalmond;
+        }
+        #social{
+            width:50px;
+            min-height:150px;
+            background-color: #ff0000;
+            position:fixed;
+            z-index:9999;
+            right:0px;
+            top:200px;
+        }
     </style>
 </head>
 <body>
-    <div id="div1">CSIT Exam</div>
+    <div id="social"></div>
+    <div id="container">
+   <div id="div1">CSIT Exam</div>
+   </div><!--container-->
 </body>
 </html>

@@ -8,9 +8,3 @@ Task6: User Registration and Login Form
 Task7: Wrap UP with all newly added html5 structure tag with site layout + audio and video, iframe, favicon, metatags
 
 
-Lab2
-Task1: Inline, Internal, External stylesheet
-Task2: Use of Different CSS Selectors Universal, ID, class, Type, Decedents, Child, Grouping, Attribute, Adjacent Sibling, General Sibling
-Task3: Complete Site layout design with different selectors with attributes
-Task4: Convert the Task 3 to Responsive Site Layout Design
-

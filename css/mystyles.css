@@ -2,6 +2,9 @@
     margin:0px;
     padding:0px;
 }
+body{
+        background-color:rgb(255, 64, 0);
+    }
 #container{
     width:1320px;
     min-height:500px;
@@ -27,3 +30,37 @@
 .col50{width:50%; float:left}
 .col25{width:25%; float:left}
 .clear{clear:both;}
+
+
+#topmenu{
+    width:1320px;
+    min-height:50px;
+    background-color:#00ffcc;
+}
+#topmenu ul{
+    list-style-type: none;
+}
+#topmenu ul li{
+    display:inline;
+    margin-top:20px;
+    padding:5px;
+}
+#topmenu ul li a{
+    text-decoration: none;
+}
+#topmenu ul li a:hover{
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 960px){
+    body{     background-color:blue;   }
+    #container{width:920px;}
+    .colm50{width:50%; float:left}
+}
+
+@media screen and (max-width: 600px){
+    body{ background-color:rgb(62, 184, 13);
+        #container{width:540px;}
+        .colsm100{width:100%; float:left}
+    }
+}

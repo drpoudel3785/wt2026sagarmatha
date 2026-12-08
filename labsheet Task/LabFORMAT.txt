@@ -1,0 +1,18 @@
+Lab Report Requirements
+
+Prepare a separate report for each lab exercise. Write the lab number, lab title, date, full name, and roll number at the top, then follow the section order below.
+
+Section	What to include
+
+1. Question	
+	Copy the complete lab question or problem statement as assigned.
+2. Objective
+	State what you will learn or accomplish by completing the exercise. One or two sentences are enough.
+3. Theory
+	Briefly explain the main concepts used in the exercise. Include relevant syntax, formulas, or algorithms where applicable.
+4. Handwritten Code
+	Write the complete source code by hand. Use clear indentation and make sure it matches the program you ran.
+5. Output
+	Paste a clear screenshot of your actual program output. Place a descriptive title with your Fullname and RollNumber in Title Bar and and in footer add Copyright info with your Fullname and Rollno. Show the input values as well if the program requires input. If the question asks you to demonstrate multiple cases, include the output for each case.
+
+6. Conclusion	In two or three sentences, summarize what the program achieved, whether the output met the objective, and what you learned.
