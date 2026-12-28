@@ -1,10 +1,15 @@
 <?php
 
-    $fruits = ["Apple", "Mango", "Orange"];
+    $fruits = ["Apple", "Mango", "Orange", "Banana"];
     echo $fruits[0];
     echo "<br>";
     echo "printing all elements at once";
     for($i=0;$i<=2;$i++){
+        echo $fruits[$i]. " ";
+    }
+    echo "<br>";
+    echo "printing all elements at once";
+    for($i=0;$i<=count($fruits);$i++){
         echo $fruits[$i]. " ";
     }
 

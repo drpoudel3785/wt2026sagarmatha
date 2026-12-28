@@ -8,15 +8,20 @@ echo "<head>";
 </head>
 <body>";
 require_once('header.php');
-include_once('header1.php');
+if(isset($_GET['page']))
+{
+    $page=$_GET['page'];
+    if(!empty($page)){
+    echo "You click on ". $page;
+}
+}
+
+include_once('footer.php');
     
 echo "<h1>Hello World</h1>";
 echo "<br>";
 
-$page=$_GET['page'];
-if(!empty($page)){
-    echo "You clicke on ". $page;
-}
+
 echo "<br>";
 date_default_timezone_set("Asia/Kathmandu");
 echo "today is".date('Y-m-d h:i:s');
@@ -36,10 +41,8 @@ $name = "Rohit";
     define("COLLEGE", "Sagarmatha College");
     echo COLLEGE;
     const PI = 3.14159;
-
     $radius = 5;
     $area = PI * $radius * $radius;
-
     echo "Area of Circle: " . $area;
 echo "<hr>";
 echo "<pre>";
